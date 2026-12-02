@@ -117,6 +117,20 @@ export default function HomePage() {
       </header>
 
       <div className="flex-1 overflow-y-auto px-4 pb-6 pt-4">
+        {/* start-from-zero foundations */}
+        <button
+          onClick={() => nav('/start/alphabet')}
+          className="mb-4 flex w-full items-center gap-3 rounded-2xl bg-gradient-to-r from-brand to-accent p-4 text-left text-white shadow-sm transition active:scale-[0.98]"
+        >
+          <span className="text-4xl">🌱</span>
+          <div className="flex-1">
+            <p className="text-xs font-semibold text-white/80">ไม่เคยเรียนมาก่อน? เริ่มที่นี่</p>
+            <p className="text-lg font-black leading-tight">เริ่มจากศูนย์ · A–Z + เสียง</p>
+            <p className="text-xs text-white/85">ฟังเสียง → พูดตาม → เล่นเกมฟัง</p>
+          </div>
+          <span className="text-2xl">→</span>
+        </button>
+
         <h2 className="mb-1 font-bold text-slate-800">เลือกหมวดที่อยากเล่น</h2>
         <p className="mb-4 text-xs text-slate-500">แตะหมวดไหนก็ได้ เล่นก่อน-หลังได้ตามใจ 🎈</p>
 

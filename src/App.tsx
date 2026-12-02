@@ -20,6 +20,7 @@ import VocabClusterPage from './pages/VocabClusterPage'
 import VocabMatchGamePage from './pages/VocabMatchGamePage'
 import VocabSpeakGamePage from './pages/VocabSpeakGamePage'
 import SettingsPage from './pages/SettingsPage'
+import AlphabetPage from './pages/AlphabetPage'
 
 function Protected({ children }: { children: React.ReactNode }) {
   return <ProtectedRoute>{children}</ProtectedRoute>
@@ -35,6 +36,7 @@ export default function App() {
       <Route path="/reset-password" element={<ResetPasswordPage />} />
       <Route path="/onboarding" element={<Protected><OnboardingPage /></Protected>} />
       <Route path="/home" element={<Protected><HomePage /></Protected>} />
+      <Route path="/start/alphabet" element={<Protected><AlphabetPage /></Protected>} />
       <Route path="/unit/:id" element={<Protected><UnitPage /></Protected>} />
       <Route path="/lesson/:id" element={<Protected><LessonPlayerPage /></Protected>} />
       <Route path="/lesson/:id/complete" element={<Protected><LessonCompletePage /></Protected>} />
